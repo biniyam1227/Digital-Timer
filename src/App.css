@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #101827;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #101827, #1e293b, #172554);
+}
+
+.timer-card {
+  width: 100%;
+  max-width: 450px;
+  padding: 45px 35px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(15px);
+}
+
+.timer-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.timer-card h1 {
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #aab7ca;
+  font-size: 14px;
+  margin-bottom: 35px;
+}
+
+.timer-display {
+  color: #38bdf8;
+  font-size: clamp(42px, 10vw, 58px);
+  font-weight: 700;
+  letter-spacing: 5px;
+  padding: 25px 10px;
+  margin-bottom: 25px;
+  border-radius: 16px;
+  background: rgba(0, 0, 0, 0.25);
+  font-variant-numeric: tabular-nums;
+  box-shadow: inset 0 2px 15px rgba(0, 0, 0, 0.2);
+}
+
+.timer-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #d1d5db;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #94a3b8;
+}
+
+.status-dot.active {
+  background: #22c55e;
+  box-shadow: 0 0 12px #22c55e;
+}
+
+.button-group {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.button-group button {
+  flex: 1;
+  min-width: 100px;
+  padding: 13px 15px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.start-btn {
+  background: #16a34a;
+}
+
+.stop-btn {
+  background: #e11d48;
+}
+
+.reset-btn {
+  background: #2563eb;
+}
+
+.button-group button:hover:not(:disabled) {
+  transform: translateY(-3px);
+  filter: brightness(1.15);
+}
+
+.button-group button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.timer-footer {
+  color: #8291a8;
+  font-size: 12px;
+  margin-top: 35px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Responsive design */
+
+@media (max-width: 480px) {
+  .timer-card {
+    padding: 35px 20px;
+  }
+
+  .timer-card h1 {
+    font-size: 26px;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+
+  .button-group button {
+    width: 100%;
+  }
+}
