@@ -51,7 +51,7 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 ### 2. Navigate to the project folder
 
 ```bash
-cd digital-timer
+cd my-react-app
 ```
 
 ### 3. Install dependencies
